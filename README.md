@@ -1,2 +1,2 @@
-# Tarea-3-Sorteo-de-equipos-
-Aplicación que permite organizar de manera aleatoria los partidos para las diferentes etapas del torneo: octavos de final, cuartos de final, semifinales y finales.
+# Tarea-3-Sorteo-de-Equipos-
+Aplicación diseñada para organizar de forma aleatoria los enfrentamientos de una liga profesional, abarcando las distintas etapas del torneo: octavos de final, cuartos de final, semifinales y final.
